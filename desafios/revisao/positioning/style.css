@@ -1,12 +1,31 @@
 @charset "UTF-8";
 
-* {
-  padding: 0;
-  margin: 0;
-  box-sizing: border-box;
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
+body {
+  min-height: 200vh;
 }
 
-body, html {
-  height: 100vh;
+/* Fixed - não ocupa espaço */
+.sticky {
+  position: sticky;
+  top: 0;
+}
+
+.static {
+  position: static;
+}
+
+/* Para de fazer parte do fluxo da página */
+.absolute {
+  position: absolute;
+  margin-top: 50px;
+}
+
+.relative_container {
+  position: absolute;
+}
+
+/* Mover livremente */
+.relative {
+  position: relative;
+  inset: 100px;
 }

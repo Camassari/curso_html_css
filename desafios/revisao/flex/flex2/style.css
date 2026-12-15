@@ -1,0 +1,12 @@
+@charset "UTF-8";
+
+.container {
+  display: flex;
+  width: 600px;
+}
+
+.item {
+  /* Flex basis é um valor base, padrão */
+  flex-basis: 200px;
+  border: 1px solid black;
+}
